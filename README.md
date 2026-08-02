@@ -62,7 +62,7 @@ I thrive in hackathons and I'm always learning and collaborating.
 - 🌐 [LinkedIn](https://linkedin.com/in/ishitak12)  
 
 ---
-
+<!---
 ## 📊 GitHub Stats
 <p align="center">
   <img src="https://github-readme-stats.vercel.app/api?username=ishitak12&show_icons=true&theme=radical" width="48%" />
