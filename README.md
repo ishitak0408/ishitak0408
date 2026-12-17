@@ -184,9 +184,21 @@ My interests lie at the intersection of Artificial Intelligence, Software Engine
 
 ## 📈 Contribution Activity
 
+
+---
+
+## 🐍 Contribution Snake
+
 <p align="center">
-  <img src="https://github-readme-activity-graph.vercel.app/graph?username=ishitak0408&theme=github-dark&hide_border=true&area=true"/>
+  <picture>
+    <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/ishitak0408/ishitak0408/output/github-snake-dark.svg" />
+    <source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/ishitak0408/ishitak0408/output/github-snake.svg" />
+    <img alt="GitHub Contribution Snake" src="https://raw.githubusercontent.com/ishitak0408/ishitak0408/output/github-snake.svg" />
+  </picture>
 </p>
+
+---
+
 
 ---
 
