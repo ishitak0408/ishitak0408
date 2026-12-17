@@ -1,5 +1,5 @@
 
-<h1 align="center">Hey, I'm Ishita Kadam 👋</h1>
+<h1 align="center">Hey, I'm Ishita 👋</h1>
 
 <h3 align="center">Building AI Beyond Notebooks.</h3>
 
